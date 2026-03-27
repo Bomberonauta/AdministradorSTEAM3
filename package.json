@@ -1,0 +1,19 @@
+{
+  "name": "adminbot-v-main",
+  "version": "1.0.0",
+  "description": "Solución para centros educativos que centraliza asistencia, cobros y pagos de estudiantes, con notificaciones a acudientes vía WhatsApp. Backend en Node.js/Express con arquitectura MVC y MySQL.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "node": "^25.8.1"
+  },
+  "devDependencies": {}
+}
